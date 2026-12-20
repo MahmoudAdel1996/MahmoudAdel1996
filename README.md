@@ -9,7 +9,7 @@ Building full-stack web applications with clean architecture.
 📍 Alexandria, Egypt
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-adel-full-stack-web-developer/)
-
+![](https://komarev.com/ghpvc/?username=MahmoudAdel1996)
 </div>
 
 ---
