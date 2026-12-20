@@ -2,10 +2,9 @@
 
 # Mahmoud Adel
 
-**Full-Stack Software Engineer — .NET · Angular · Flutter**
+**Full-Stack Software Engineer — .NET · Angular**
 
-Building full-stack web applications and offline-first mobile products
-with clean architecture and respect for user privacy.
+Building full-stack web applications with clean architecture.
 
 📍 Alexandria, Egypt
 
